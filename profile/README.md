@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://ryntra.io"><img src="assets/terminal.jpg" alt="Ryntra — Say what to do. Your agent does the rest. The Ryntra terminal on a computer and on a phone: the line that tells your agent what to do, and the coins launching right now." width="100%"></a>
+  <a href="https://ryntra.io"><img src="assets/terminal.jpg" alt="Ryntra — Say it. Your agent does the rest. The Ryntra terminal on a computer and on a phone: the menu across the top, the line that tells your agent what to do, what changed on the market, and the coins launching right now." width="100%"></a>
 </p>
 
 <h3 align="center">Say it. Your agent does the rest.</h3>
 
-<p align="center">A trading terminal for Solana with your own AI agent — built on DFlow, Jupiter, Meteora (DLMM Pro included), Phoenix and Helius.</p>
+<p align="center">A trading terminal for Solana with your own AI agent — built on DFlow, Jupiter, Meteora (DLMM Pro included), Phoenix, pm-AMM and Helius.</p>
 
 <p align="center">
   <a href="https://ryntra.io"><b>ryntra.io</b></a> ·
@@ -20,9 +20,10 @@
 
 Tell your agent *“trade JUP every day”*, *“copy this wallet”* or *“launch me a token”*, sign its budget once in your own
 wallet, and it does the work inside limits that live on-chain: it buys by its plan and sells on its own at your stop,
-the money landing only in your wallet. Spot swaps via DFlow and Jupiter, Phoenix perpetual futures, private balances on
-Helius Privacy Rings, bots that trade on your budget, Earn on any coin's page, and launches — on the web, on any phone
-and as an Android app.
+the money landing only in your wallet. Spot swaps via DFlow and Jupiter; Phoenix perpetual futures, with a floor when
+you want one — a bet on a pm-AMM prediction market under the same approval; a Predictions shelf on the pm-AMM; private
+balances on Helius Privacy Rings; bots that trade on your budget; Earn on any coin's page; and launches — on the web,
+on any phone and as an Android app.
 
 **Live on Solana mainnet, Meteora DLMM Pro included:** positions of many ranges in a shape you can paint, limit orders with a maker bonus, a
 grid on those orders and launches straight into a pool — each signed in your own wallet.
