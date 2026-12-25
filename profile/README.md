@@ -2,6 +2,11 @@
   <a href="https://ryntra.io"><img src="assets/terminal.jpg" alt="Ryntra — Say it. Your agent does the rest. The Ryntra terminal on a computer and on a phone: the menu across the top, the line that tells your agent what to do, what changed on the market, and the coins launching right now." width="100%"></a>
 </p>
 
+> [!IMPORTANT]
+> **Ryntra is for sale.** The source code, the Android app in the Solana dApp Store, the name, the design and ryntra.io
+> pass to one new owner. Write to [hello@ryntra.io](mailto:hello@ryntra.io?subject=Ryntra%3A%20an%20offer).
+> The site works until January 10, 2027; new perps, bets, launches and agents are already off.
+
 <h3 align="center">Say it. Your agent does the rest.</h3>
 
 <p align="center">A trading terminal for Solana with your own AI agent — built on DFlow, Jupiter, Meteora (DLMM Pro included), Phoenix, pm-AMM and Helius.</p>
@@ -25,7 +30,7 @@ you want one — a bet on a pm-AMM prediction market under the same approval; a 
 balances on Helius Privacy Rings; bots that trade on your budget; Earn on any coin's page; and launches — on the web,
 on any phone and as an Android app.
 
-**Live on Solana mainnet, Meteora DLMM Pro included:** positions of many ranges in a shape you can paint, limit orders with a maker bonus, a
+**Built for Solana mainnet, Meteora DLMM Pro included:** positions of many ranges in a shape you can paint, limit orders with a maker bonus, a
 grid on those orders and launches straight into a pool — each signed in your own wallet.
 
 <p align="center">
